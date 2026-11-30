@@ -4,7 +4,7 @@
 
 ---
 
-<p align="center"><a href="#"><img src="https://img.shields.io/badge/arXiv-preprint-b31b1b.svg" height="28" alt="arXiv"></a> <a href="environment.yml"><img src="https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white" height="28" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-core-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" height="28" alt="License: MIT"></a></p>
+<p align="center"><a href="https://arxiv.org/abs/2611.36054"><img src="https://img.shields.io/badge/arXiv-2611.36054-b31b1b.svg" height="28" alt="arXiv"></a> <a href="environment.yml"><img src="https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white" height="28" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-core-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" height="28" alt="License: MIT"></a></p>
 
 ## 💡 Overview
 
