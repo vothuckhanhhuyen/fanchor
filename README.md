@@ -67,3 +67,16 @@ Each `run_<method>.sh` trains every setting with seeds 0-4 (`train.py`), then av
 ## 🙏 Acknowledgements
 
 Baselines and evaluation build on <a href="https://github.com/pliang279/FactorCL">FactorCL</a>, <a href="https://github.com/uhlerlab/DisentangledSSL">DisentangledSSL</a>, <a href="https://github.com/Vascorn/RePercENT">RePercENT</a>, <a href="https://github.com/pseulki/rococo">RoCOCO</a> and <a href="https://github.com/Bizilizi/VGGSounder">VGGSounder</a>.
+
+## 📝 Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{vo2026aligned,
+  title={Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees},
+  author={Vo, Huyen and Mart{\'\i}nez-Garc{\'\i}a, Mar{\'\i}a and Fischer, Jonas and Valera, Isabel},
+  journal={arXiv preprint arXiv:2611.36054},
+  year={2026}
+}
+```
