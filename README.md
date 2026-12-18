@@ -1,18 +1,18 @@
-<h1 align="center">FAnchor</h1>
-
 <h3 align="center"><em>Aligned, yet distinct</em>: Shared–Private Factorization of Multimodal Representations<br>with Formal Guarantees</h3>
+
+<p align="center"><a href="https://vothuckhanhhuyen.github.io">Huyen Vo</a> · <a href="https://machinelearning.uni-saarland.de/maria-martinez-garcia/">María Martínez-García</a> · <a href="https://explainablemachines.com/members/jonas-fischer.html">Jonas Fischer</a> · <a href="https://machinelearning.uni-saarland.de/isabel-valera/">Isabel Valera</a></p>
 
 ---
 
 <p align="center"><a href="https://arxiv.org/abs/2611.36054"><img src="https://img.shields.io/badge/arXiv-2611.36054-b31b1b.svg" height="28" alt="arXiv"></a> <a href="environment.yml"><img src="https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white" height="28" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-core-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" height="28" alt="License: MIT"></a></p>
 
-## 💡 Overview
+## Overview
 
 Official PyTorch implementation of **FAnchor**. FAnchor takes pre-extracted foundation model embeddings as input and learns shared and private (i.e., modality-specific) representations for each modality.
 
 The repository also includes the baselines (FactorCL, DisentangledSSL, JointOpt, RePercENT) and the data, feature extraction and evaluation pipelines for every dataset.
 
-## 🛠️ Setup
+## Setup
 
 Run everything from the repo root.
 
@@ -29,7 +29,7 @@ git clone https://github.com/Bizilizi/VGGSounder third_party/VGGSounder
 mkdir -p logs_cluster/{clevr4,vggsound,rococo,synthetic}
 ```
 
-## 📂 Repository Map
+## Repository Map
 
 | Path | Contents |
 | --- | --- |
@@ -41,7 +41,7 @@ mkdir -p logs_cluster/{clevr4,vggsound,rococo,synthetic}
 | [`evaluate.py`](evaluate.py) | Evaluation metrics per dataset. |
 | [`summarize.py`](summarize.py) | Averages results over seeds. |
 
-## 📊 Datasets
+## Datasets
 
 | Dataset | Data | Encoders | Methods |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ mkdir -p logs_cluster/{clevr4,vggsound,rococo,synthetic}
 
 FAnchor is `fanchor` (with `hier_cond=True`: FAnchor + Cond.). Baselines: `factorcl`, `disentangledssl`, `jointdisen` (JointOpt), `repercent`.
 
-## 🚀 Running
+## Running
 
 For each dataset, run three steps in order, waiting for each to finish:
 
@@ -64,11 +64,11 @@ sbatch slurm_scripts/<dataset>/run_<method>.sh       # 3. training  -> results/
 
 Each `run_<method>.sh` trains every setting with seeds 0-4 (`train.py`), then averages the seeds (`summarize.py`).
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
-Baselines and evaluation build on <a href="https://github.com/pliang279/FactorCL">FactorCL</a>, <a href="https://github.com/uhlerlab/DisentangledSSL">DisentangledSSL</a>, <a href="https://github.com/Vascorn/RePercENT">RePercENT</a>, <a href="https://github.com/pseulki/rococo">RoCOCO</a> and <a href="https://github.com/Bizilizi/VGGSounder">VGGSounder</a>.
+Baselines and evaluation build on <a href="https://github.com/pliang279/FactorCL">FactorCL</a>, <a href="https://github.com/uhlerlab/DisentangledSSL">DisentangledSSL</a>, <a href="https://github.com/Vascorn/RePercENT">RePercENT</a>, <a href="https://github.com/pseulki/rococo">RoCOCO</a> and <a href="https://github.com/Bizilizi/VGGSounder">VGGSounder</a>. We appreciate their great work!
 
-## 📝 Citation
+## Citation
 
 If you find this work useful, please cite:
 
