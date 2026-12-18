@@ -12,6 +12,8 @@ Official PyTorch implementation of **FAnchor**. FAnchor takes pre-extracted foun
 
 The repository also includes the baselines (FactorCL, DisentangledSSL, JointOpt, RePercENT) and the data, feature extraction and evaluation pipelines for every dataset.
 
+<p align="center"><img src="architecture.png" width="100%" alt="FAnchor architecture"></p>
+
 ## Setup
 
 Run everything from the repo root.
