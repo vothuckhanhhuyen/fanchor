@@ -1,8 +1,5 @@
-<h3 align="center"><em>Aligned, yet distinct</em>: Shared–Private Factorization of Multimodal Representations<br>with Formal Guarantees</h3>
-
+<h2 align="center"><em>Aligned, yet distinct</em>: Shared–Private Factorization of Multimodal Representations<br>with Formal Guarantees</h2>
 <p align="center"><a href="https://vothuckhanhhuyen.github.io">Huyen Vo</a> · <a href="https://machinelearning.uni-saarland.de/maria-martinez-garcia/">María Martínez-García</a> · <a href="https://explainablemachines.com/members/jonas-fischer.html">Jonas Fischer</a> · <a href="https://machinelearning.uni-saarland.de/isabel-valera/">Isabel Valera</a></p>
-
----
 
 <p align="center"><a href="https://arxiv.org/abs/2611.36054"><img src="https://img.shields.io/badge/arXiv-2611.36054-b31b1b.svg" height="28" alt="arXiv"></a> <a href="environment.yml"><img src="https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white" height="28" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-core-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" height="28" alt="License: MIT"></a></p>
 
@@ -82,3 +79,7 @@ If you find this work useful, please cite:
   year={2026}
 }
 ```
+
+## Contact
+
+If you have any questions, please contact <a href="https://vothuckhanhhuyen.github.io">Huyen Vo</a> at <a href="mailto:vothuckhanhhuyenvn@gmail.com">vothuckhanhhuyenvn@gmail.com</a>.
